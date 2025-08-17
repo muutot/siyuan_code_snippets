@@ -13,6 +13,18 @@ body {
     background-color: #00000000 !important;
 }
 
-.protyle-wysiwyg img {
-    background: wheat !important;
+/* 图片背景 添加米色背景 */
+span[data-type='img'] img {
+     background: wheat !important;
 }
+
+/* 特殊情况,透明: 表情图, 标题图标 */
+img.emoji,
+img.b3-list-item__graphic,
+.protyle-top img,
+.layout-tab-bar img
+{
+    background: #00000000 !important;
+}
+
+

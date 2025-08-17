@@ -16,7 +16,7 @@
 }
 
 .protyle-title {
-    margin: 5px 0 0 10px !important;
+    margin: 5px 0 0 0 !important;
     width: 100%;
     font-size: 1.3em;
     top: 8px;
@@ -63,10 +63,18 @@
 }
 
 /* 按钮位置 */
-body:not(.body-asri--mobile) .protyle-background:not(.without-icon) .protyle-background__img.fn__none + .protyle-background__ia .protyle-background__action {
-    top: 18px;
-    left: 128px;
-    --y: 0;
-    --x: 0;
-    display: block;
+.protyle-background__icon[data-type="open-emoji"].fn__none ~ .protyle-background__action{
+    top: 18px !important;
+    left: 1px !important;
+    --y: 0 !important;
+    --x: 0 !important;
+    display: block !important;
+}
+
+.protyle-background__icon[data-type="open-emoji"] ~ .protyle-background__action{
+    top: 18px !important;
+    left: 100px !important;
+    --y: 0 !important;
+    --x: 0 !important;
+    display: block !important;
 }
