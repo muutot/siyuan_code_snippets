@@ -65,3 +65,13 @@ div#AsriTopbarRightSpacing {
 .protyle-breadcrumb {
     height: 30px;
 }
+
+
+#toolbar.toolbar.fn__flex {
+    background: #00000000;
+    margin-bottom: -30px;
+    height: 26px;
+}
+.status {
+    background: #00000000;
+}
