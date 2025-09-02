@@ -26,6 +26,7 @@ div.li > div.p[data-type="NodeParagraph"] > div {
     counter-reset: none;
 }
 
+/* 隐藏默认序号 */
 .protyle-wysiwyg .li[data-subtype=o] > .protyle-action,
 .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] > .protyle-action,
 .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] > .protyle-action,
@@ -42,10 +43,14 @@ div.li > div.p[data-type="NodeParagraph"] > div {
 .protyle-wysiwyg .li[data-subtype=o] {
     counter-increment: olcounter1;
 
+    & .protyle-action::after {
+        width: fit-content;
+        right: auto;
+        left: unset;
+    }
+
     & > .protyle-action::after {
         content: counter(olcounter1, -moz-devanagari) ".";
-        width: 200px;
-        right: 0;
         color: violet;
     }
 }
