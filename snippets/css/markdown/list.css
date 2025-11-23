@@ -26,7 +26,6 @@ div.li > div.p[data-type="NodeParagraph"] > div {
     counter-reset: none;
 }
 
-/* 隐藏默认序号 */
 .protyle-wysiwyg .li[data-subtype=o] > .protyle-action,
 .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] > .protyle-action,
 .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] > .protyle-action,
@@ -52,13 +51,6 @@ div.li > div.p[data-type="NodeParagraph"] > div {
 }
 
 :not(.export-img) > .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] {
-    & > .protyle-action {
-        padding-left: 25px;
-
-        & + div {
-            padding-left: 15px;
-        }
-    }
 
     & > .protyle-action::after {
         content: counter(olcounter1, -moz-devanagari) "." counter(olcounter2, decimal);
@@ -67,13 +59,6 @@ div.li > div.p[data-type="NodeParagraph"] > div {
 }
 
 :not(.export-img) > .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] {
-    & > .protyle-action {
-        padding-left: 50px;
-
-        & + div {
-            padding-left: 30px;
-        }
-    }
 
     & > .protyle-action::after {
         content: counter(olcounter1, decimal) "." counter(olcounter2, decimal) "." counter(olcounter3, decimal);
@@ -82,13 +67,6 @@ div.li > div.p[data-type="NodeParagraph"] > div {
 }
 
 :not(.export-img) > .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] {
-    & > .protyle-action {
-        padding-left: 75px;
-
-        & + div {
-            padding-left: 45px;
-        }
-    }
 
     & > .protyle-action::after {
         content: counter(olcounter1, decimal) "." counter(olcounter2, decimal) "." counter(olcounter3, decimal) "." counter(olcounter4, decimal);
@@ -97,13 +75,6 @@ div.li > div.p[data-type="NodeParagraph"] > div {
 }
 
 :not(.export-img) > .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] {
-    & > .protyle-action {
-        padding-left: 150px;
-
-        & + div {
-            padding-left: 75px;
-        }
-    }
 
     & > .protyle-action::after {
         content: counter(olcounter1, decimal) "." counter(olcounter2, decimal) "." counter(olcounter3, decimal) "." counter(olcounter4, decimal) "." counter(olcounter5, decimal);

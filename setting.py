@@ -6,7 +6,8 @@ class OutputFlag:
     SIYUAN = 1 << 2
 
 
-siyuan_doc_path = "b:/note/Siyuan"  # 填写实际的思源文本路径,
+siyuan_doc_path = "b:/data/note/Siyuan"  # 填写实际的思源文本路径,
+# siyuan_doc_path = r"C:\Users\Administrator\Desktop\新建文件夹"  # 填写实际的思源文本路径,
 siyuan_doc_path_test = "./output/"  # 测试输出路径
 
 conf_path_postfix = "data/snippets/conf.json"
