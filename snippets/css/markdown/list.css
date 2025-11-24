@@ -40,23 +40,25 @@ div.li > div.p[data-type="NodeParagraph"] > div {
     display: table;
 }
 
-.protyle-wysiwyg .li[data-subtype=o] {
-    counter-increment: olcounter1;
 
-    & .protyle-action::after {
-        width: fit-content;
-        right: auto;
-        left: unset;
-    }
+:not(.export-img) > .protyle-wysiwyg .li[data-subtype=o] {
 
     & > .protyle-action::after {
         content: counter(olcounter1, -moz-devanagari) ".";
+        width: 200px;
+        right: 0;
         color: violet;
     }
 }
 
-.protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] {
-    counter-increment: olcounter2;
+:not(.export-img) > .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] {
+    & > .protyle-action {
+        padding-left: 25px;
+
+        & + div {
+            padding-left: 15px;
+        }
+    }
 
     & > .protyle-action::after {
         content: counter(olcounter1, -moz-devanagari) "." counter(olcounter2, decimal);
@@ -64,8 +66,14 @@ div.li > div.p[data-type="NodeParagraph"] > div {
     }
 }
 
-.protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] {
-    counter-increment: olcounter3;
+:not(.export-img) > .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] {
+    & > .protyle-action {
+        padding-left: 50px;
+
+        & + div {
+            padding-left: 30px;
+        }
+    }
 
     & > .protyle-action::after {
         content: counter(olcounter1, decimal) "." counter(olcounter2, decimal) "." counter(olcounter3, decimal);
@@ -73,8 +81,14 @@ div.li > div.p[data-type="NodeParagraph"] > div {
     }
 }
 
-.protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] {
-    counter-increment: olcounter4;
+:not(.export-img) > .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] {
+    & > .protyle-action {
+        padding-left: 75px;
+
+        & + div {
+            padding-left: 45px;
+        }
+    }
 
     & > .protyle-action::after {
         content: counter(olcounter1, decimal) "." counter(olcounter2, decimal) "." counter(olcounter3, decimal) "." counter(olcounter4, decimal);
@@ -82,11 +96,68 @@ div.li > div.p[data-type="NodeParagraph"] > div {
     }
 }
 
-.protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] {
-    counter-increment: olcounter5;
+:not(.export-img) > .protyle-wysiwyg .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] .li[data-subtype=o] {
+    & > .protyle-action {
+        padding-left: 150px;
+
+        & + div {
+            padding-left: 75px;
+        }
+    }
 
     & > .protyle-action::after {
         content: counter(olcounter1, decimal) "." counter(olcounter2, decimal) "." counter(olcounter3, decimal) "." counter(olcounter4, decimal) "." counter(olcounter5, decimal);
         color: orange;
     }
 }
+
+/* 清除Asri骚操作*/
+:not(.export-img) > .protyle-wysiwyg {
+    & .li[data-subtype=o] {
+        counter-increment: olcounter1;
+
+        & .li[data-subtype=o] {
+            counter-increment: olcounter2;
+
+            & .li[data-subtype=o] {
+                counter-increment: olcounter3;
+
+                & .li[data-subtype=o] {
+                    counter-increment: olcounter4;
+
+                    & .li[data-subtype=o] {
+                        counter-increment: olcounter5;
+
+                        & .li[data-subtype=o] {
+                            counter-increment: olcounter6;
+
+                            & .li[data-subtype=o] {
+                                counter-increment: olcounter7;
+
+                                & .li[data-subtype=o] {
+                                    counter-increment: olcounter8;
+
+                                    & .li[data-subtype=o] {
+                                        counter-increment: olcounter9;
+
+                                        & .li[data-subtype=o] {
+                                            counter-increment: olcounter10;
+
+                                            & .li[data-subtype=o] {
+                                                counter-increment: olcounter11;
+
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+
+}
+
